@@ -1,0 +1,8 @@
+torch
+transformers
+accelerate
+modelscope
+pyyaml
+scikit-learn
+numpy
+tqdm

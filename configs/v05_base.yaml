@@ -1,0 +1,4 @@
+model_id: "Qwen/Qwen3-4B"
+use_modelscope: true
+dtype: "bfloat16"
+probe_layer: 16
